@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <!-- Header TextViews -->
+    <TextView
+        android:id="@+id/showBook"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="60dp"
+        android:textSize="32sp"
+        android:layout_centerHorizontal="true"
+        android:text="Show all Books"
+        android:textAppearance="?android:attr/textAppearanceMedium" />
+
+    <TextView
+        android:id="@+id/totalBalance"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/showBook"
+        android:layout_alignParentEnd="true"
+        android:layout_marginTop="30dp"
+        android:layout_marginEnd="186dp"
+        android:text="Total Balance : "
+        android:textAppearance="?android:attr/textAppearanceMedium"
+        android:textSize="24sp" />
+
+    <!-- RecyclerView to display books -->
+    <TextView
+        android:id="@+id/Balancevalue"
+        android:layout_width="140dp"
+        android:layout_height="42dp"
+        android:layout_below="@id/showBook"
+        android:layout_alignParentEnd="true"
+        android:layout_marginTop="25dp"
+        android:layout_marginEnd="26dp"
+        android:text="0.0"
+        android:textAppearance="?android:attr/textAppearanceMedium"
+        android:textSize="24sp" />
+
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/mRecycler"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_below="@id/Balancevalue"
+        android:layout_above="@id/newBook"
+        android:layout_marginTop="10dp"
+        android:layout_marginBottom="10dp"
+        android:clipToPadding="false"
+        android:paddingBottom="16dp" />
+
+    <!-- FloatingActionButton to add a new book -->
+    <com.google.android.material.floatingactionbutton.FloatingActionButton
+        android:id="@+id/newBook"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_alignParentEnd="true"
+        android:layout_alignParentBottom="true"
+        android:layout_margin="30dp"
+        android:layout_marginStart="30dp"
+        android:layout_marginTop="30dp"
+        android:layout_marginEnd="33dp"
+        android:layout_marginBottom="6dp"
+        android:background="@drawable/background_gradient"
+        android:contentDescription="Add a new book"
+        android:foregroundGravity="center"
+        app:srcCompat="@drawable/add_book" />
+
+</RelativeLayout>
